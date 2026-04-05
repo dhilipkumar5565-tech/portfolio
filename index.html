@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Google Fonts for futuristic, clean look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Load Screen -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="orbital-spinner">
+                <div class="orbital orbital-1"></div>
+                <div class="orbital orbital-2"></div>
+                <div class="orbital orbital-3"></div>
+            </div>
+            <div class="percentage" id="loading-percentage">0%</div>
+        </div>
+        <div class="loading-text" style="position: absolute; bottom: 8vh; font-weight: 300; letter-spacing: 10px; font-size: 0.8rem; text-transform: uppercase;">Loading...</div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+    <div class="cursor-spotlight" id="cursor-spotlight"></div>
+
+    <!-- Sticky Navbar -->
+    <nav id="navbar">
+        <div class="nav-brand">PORTFOLIO.</div>
+        <ul class="nav-links">
+            <li><a href="#hero" class="nav-link active">Home</a></li>
+            <li><a href="#profile" class="nav-link">Profile</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <!-- Mobile Menu Toggle -->
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Parallax Background Overlay -->
+    <div class="background-particles"></div>
+
+    <!-- Cinematic Background Animation -->
+    <div class="cinematic-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- 1. Hero Section -->
+    <header id="hero" class="section">
+        <div class="hero-content">
+            <h1 class="name-display" style="animation: fadeDown 1s ease forwards 0.5s; opacity: 0; min-height: auto; font-size: 4rem;">Welcome to the Portfolio</h1>
+            <a href="#profile" class="btn-glow" id="btn-enter" style="margin-top: 2rem;">
+                <span>Enter Portfolio</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- 2. Profile Section -->
+    <section id="profile" class="section reveal">
+        <h2 class="section-title"><span>PROFILE</span></h2>
+        <div class="profile-container tilt-card">
+            <div class="profile-card-inner glass-panel">
+                <div class="profile-image-wrapper">
+                    <img src="profile.jpg" alt="Dhilip Kumar Profile" class="profile-img">
+                </div>
+                <div class="profile-info">
+                    <h3 contenteditable="true" class="editable-name">Dhilip Kumar</h3>
+                    <h4 contenteditable="true" class="editable-title">Web Developer | Python Developer</h4>
+                    <p contenteditable="true" class="editable-intro">A passionate software engineer specializing in scalable architectures and modern web technologies. I build high-performance applications with an emphasis on state-of-the-art design and exceptional user experience.</p>
+                    <div class="status-indicator">
+                        <span class="dot pulse"></span>
+                        <span>I'm here to work</span>
+                    </div>
+
+                    <div class="profile-skills-mini">
+                        <span class="skill-badge"><i class="fab fa-python"></i> Python</span>
+                        <span class="skill-badge"><i class="fab fa-js"></i> Web development</span>
+                        <span class="skill-badge"><i class="fas fa-microchip"></i> Critical thinker</span>
+                    </div>
+                    <div class="profile-actions">
+                        <a href="tel:+916383210633" class="btn-glow-small" style="background: var(--accent); color: var(--bg-primary); font-weight: bold; width: 100%; text-align: center;">Hire Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. About Me Section -->
+    <section id="about" class="section reveal">
+        <h2 class="section-title">ABOUT <span>ME</span></h2>
+        <div class="about-container tilt-card">
+            <div class="about-content-innovative glass-panel" style="padding: 4rem;">
+                <div class="about-text-column" style="max-width: 900px; margin: 0 auto;">
+                    <p class="lead-text">Pioneering digital experiences with code and creative precision.</p>
+                    <p>I specialize in building complex, high-performance web applications that bridge the gap between architectural stability and stunning visual design. My approach is rooted in clean logic, scalable systems, and user-centric innovation.</p>
+                    
+                    <!-- Innovative Skill Dashboard -->
+                    <div class="innovative-skill-dashboard">
+                        <div class="skill-meter-box">
+                            <div class="skill-label">
+                                <span><i class="fab fa-python"></i> Python Mastery</span>
+                                <span class="percentage-label">95%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-meter-box">
+                            <div class="skill-label">
+                                <span><i class="fas fa-code"></i> Web Development</span>
+                                <span class="percentage-label">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-meter-box">
+                            <div class="skill-label">
+                                <span><i class="fas fa-brain"></i> Critical Thinker</span>
+                                <span class="percentage-label">SYSTEM CORE</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress glow-pulse" style="width: 100%;"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Personal Narrative -->
+                    <div class="personal-narrative" style="margin-top: 3rem; text-align: left;">
+                        <h3 style="color: var(--accent); margin-bottom: 1.5rem; font-size: 1.8rem;">My Passion & Dedication</h3>
+                        <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-muted); margin-bottom: 1.5rem;">
+                            I am fueled by a deep-seated passion for transforming complex problems into elegant, functional solutions. For me, development is more than just writing code; it's about crafting an experience that leaves a lasting impact. I approach every project with a relentless drive for perfection and a commitment to pushing the boundaries of what's possible in the digital realm.
+                        </p>
+                        <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-muted);">
+                            My journey is defined by continuous learning and an unwavering dedication to my craft. I take immense pride in my work, ensuring that every system I build is not only technically robust but also intuitively designed for the end user. Innovation is my heartbeat, and excellence is my standard.
+                        </p>
+                    </div>
+
+                    <div class="about-cta" style="margin-top: 3rem; text-align: center;">
+                        <a href="#contact" class="btn-glow-small">Let's Build Something Extraordinary</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Education Log (Separate & Horizontal) -->
+    <section id="education" class="section reveal">
+        <h2 class="section-title">EDUCATION <span>LOG</span></h2>
+        <div class="edu-timeline">
+
+            <!-- Timeline Item 1 -->
+            <div class="edu-timeline-item reveal-smooth-left">
+                <div class="edu-timeline-content glass-panel">
+                    <div class="edu-year">2023 - 2024</div>
+                    <h3>HSC</h3>
+                    <p class="edu-school">Cluny Matric Higher Secondary School</p>
+                    <p class="edu-desc">Higher Secondary Education (HSC) helped me build a strong academic foundation and improve my analytical and problem-solving skills.</p>
+                    <span class="edu-status pulse-status">Completed</span>
+                </div>
+                <div class="edu-timeline-dot"></div>
+            </div>
+
+            <!-- Timeline Item 2 -->
+            <div class="edu-timeline-item right reveal-smooth-right">
+                <div class="edu-timeline-dot"></div>
+                <div class="edu-timeline-content glass-panel">
+                    <div class="edu-year">2024 - 2028</div>
+                    <h3>BE CSE</h3>
+                    <p class="edu-school">SKP Engineering College</p>
+                    <p class="edu-desc">Bachelor of Engineering in Computer Science — focusing on software development, web technologies, and systems architecture.</p>
+                    <span class="edu-status pulse-status">Completed</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 5. Skills Section -->
+    <section id="skills" class="section reveal">
+        <h2 class="section-title">TECHNICAL <span>SKILLS</span></h2>
+        <!-- Innovative Skills Grid with 3D Cards -->
+        <div class="skills-grid-innovative">
+            
+            <div class="skill-card glass-panel tilt-card">
+                <i class="fab fa-html5 skill-icon" style="color: #E34F26;"></i>
+                <h3>HTML5</h3>
+            </div>
+            
+            <div class="skill-card glass-panel tilt-card">
+                <i class="fab fa-css3-alt skill-icon" style="color: #1572B6;"></i>
+                <h3>CSS3</h3>
+            </div>
+
+            <div class="skill-card glass-panel tilt-card">
+                <i class="fab fa-js skill-icon" style="color: #F7DF1E;"></i>
+                <h3>JavaScript</h3>
+            </div>
+
+            <div class="skill-card glass-panel tilt-card">
+                <i class="fab fa-react skill-icon" style="color: #61DAFB;"></i>
+                <h3>React</h3>
+            </div>
+
+            <div class="skill-card glass-panel tilt-card">
+                <i class="fab fa-node-js skill-icon" style="color: #339933;"></i>
+                <h3>Node.js</h3>
+            </div>
+
+            <div class="skill-card glass-panel tilt-card">
+                <i class="fab fa-python skill-icon" style="color: #3776AB;"></i>
+                <h3>Python</h3>
+            </div>
+            
+            <div class="skill-card glass-panel tilt-card">
+                <i class="fab fa-java skill-icon" style="color: #007396;"></i>
+                <h3>Java</h3>
+            </div>
+
+            <div class="skill-card glass-panel tilt-card">
+                <i class="fas fa-code skill-icon" style="color: #00599C;"></i>
+                <h3>C++</h3>
+            </div>
+
+            <div class="skill-card glass-panel tilt-card">
+                <i class="fab fa-git-alt skill-icon" style="color: #F05032;"></i>
+                <h3>Git / DevOps</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 6. Projects Section -->
+    <section id="projects" class="section reveal">
+        <h2 class="section-title">LAUNCHED <span>PROJECTS</span></h2>
+        <div class="projects-grid">
+            
+            <!-- Project 1 -->
+            <div class="project-flip-card tilt-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front" style="background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=600&auto=format&fit=crop');">
+                        <div class="card-overlay">
+                            <h3>Movie booking website</h3>
+                            <p>Online platform</p>
+                        </div>
+                    </div>
+                    <div class="flip-card-back glass-panel">
+                        <h3>Cinematic website with 3d animations</h3>
+                        <p>A cinematic online movie booking website with more innovative skkills and stuffs added to the platform.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span> <span>CSS</span> <span>JAVA SCRIPT</span>
+                        </div>
+                        <a href="#" class="btn-glow-small">View Project</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-flip-card tilt-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=600&auto=format&fit=crop');">
+                        <div class="card-overlay">
+                            <h3>Attendance System</h3>
+                            <p>Professional register system</p>
+                        </div>
+                    </div>
+                    <div class="flip-card-back glass-panel">
+                        <h3>College Attendance Register System</h3>
+                        <p>Real-time usage for the college.</p>
+                        <div class="tech-stack">
+                            <span>Frontend</span> <span>Backend</span> <span>Database</span>
+                        </div>
+                        <a href="#" class="btn-glow-small">View Project</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 7. Certifications Section -->
+    <section id="certifications" class="section reveal">
+        <h2 class="section-title">CREDENTIALS <span>CERT</span></h2>
+        <div class="certs-grid">
+            <div class="cert-card glass-panel tilt-card">
+                <img src="HTML image.png" alt="Certificate 1">
+                <h3>HTML</h3>
+                <p>LINKEDIN</p>
+                <a href="Html certificate.pdf" class="cert-link">Verify Credentials <i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <div class="cert-card glass-panel tilt-card">
+                <img src="CSS image.png" alt="Certificate 2">
+                <h3>CSS</h3>
+                <p>LINKEDIN</p>
+                <a href="CSS Certificate.pdf" class="cert-link">Verify Credentials <i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <div class="cert-card glass-panel tilt-card">
+                <img src="JS image.png" alt="Certificate 3">
+                <h3>Java Script</h3>
+                <p>LINKEDIN</p>
+                <a href="Java script certificate.pdf" class="cert-link">Verify Credentials <i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <div class="cert-card glass-panel tilt-card">
+                <img src="DSA image.png" alt="Certificate 4">
+                <h3>DSA</h3>
+                <p>LINKEDIN</p>
+                <a href="DSA Certificate.pdf" class="cert-link">Verify Credentials <i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <div class="cert-card glass-panel tilt-card">
+                <img src="C++ image.png" alt="Certificate 5">
+                <h3>C++</h3>
+                <p>Cybernaut</p>
+                <a href="C++ Certificate.pdf" class="cert-link">Verify Credentials <i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <div class="cert-card glass-panel tilt-card">
+                <img src="Python image.png" alt="Certificate 6">
+                <h3>Python</h3>
+                <p>Cybernaut</p>
+                <a href="Python Certificate.pdf" class="cert-link">Verify Credentials <i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <div class="cert-card glass-panel tilt-card">
+                <img src="Java image.png" alt="Certificate 7">
+                <h3>Java</h3>
+                <p>Cybernaut</p>
+                <a href="Java Certificate.pdf" class="cert-link">Verify Credentials <i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <div class="cert-card glass-panel tilt-card">
+                <img src="WEB DEVELOPEMENT image.png" alt="Certificate 8">
+                <h3>Web Development</h3>
+                <p>LINKEDIN</p>
+                <a href="Web development certificate.pdf" class="cert-link">Verify Credentials <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Resume Section (Normal Style) -->
+    <section id="resume" class="section reveal">
+        <h2 class="section-title">MY <span>RESUME</span></h2>
+        <div class="resume-container-standard">
+            <div class="resume-intro glass-panel tilt-card">
+                <div class="resume-icon-box">
+                    <i class="fas fa-file-invoice"></i>
+                </div>
+                <div class="resume-text">
+                    <h3>Professional Summary</h3>
+                    <p>A detail-oriented Web Developer with expertise in building responsive and dynamic applications. My resume highlights my academic achievements, technical skills, and key projects.</p>
+                    <div class="resume-buttons">
+                        <button id="view-resume-btn" class="btn-glow-small btn-resume-action">
+                            <i class="fas fa-eye"></i> View Resume
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Contact Section -->
+    <section id="contact" class="section reveal">
+        <h2 class="section-title">SECURE <span>CONTACT</span></h2>
+        <div class="contact-grid">
+            <div class="contact-form-wrapper">
+                <form id="contact-form" class="glass-panel tilt-card">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Identifier (Name)</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Comm-Link (Email)</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder=" "></textarea>
+                        <label for="message">Encrypted Transmission (Message)</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="btn-glow" id="btn-submit" style="width:100%; justify-content:center;">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+            
+            <div class="contact-socials glass-panel tilt-card">
+                <h3>Social Connections</h3>
+                <p>Connect with me directly or across the web.</p>
+                <div class="contact-methods" style="margin-bottom: 2rem;">
+                    <p style="color: var(--text-main); margin-bottom: 0.5rem;">
+                        <a href="mailto:dhilipkumar5565@gmail.com" style="color: inherit; text-decoration: none;">
+                            <i class="fas fa-envelope" style="color: var(--accent); margin-right: 10px;"></i> dhilipkumar5565@gmail.com
+                        </a>
+                    </p>
+                    <p style="color: var(--text-main); margin-bottom: 0.5rem;">
+                        <a href="tel:+916383210633" style="color: inherit; text-decoration: none;">
+                            <i class="fas fa-phone-alt" style="color: var(--accent); margin-right: 10px;"></i> +91 63832 10633
+                        </a>
+                    </p>
+                    <p style="color: var(--text-main); margin-bottom: 0;">
+                        <a href="https://wa.me/916383210633" target="_blank" style="color: inherit; text-decoration: none;">
+                            <i class="fab fa-whatsapp" style="color: var(--accent); margin-right: 10px;"></i> WhatsApp Me
+                        </a>
+                    </p>
+                </div>
+                <div class="socials-list" style="gap:1.5rem;">
+                    <a href="https://www.linkedin.com/in/dhilip-kumar-3ba630335?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="btn-glow" style="width:100%; justify-content:space-between;">
+                        <span><i class="fab fa-linkedin-in" style="margin-right:8px;"></i> LinkedIn</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="https://github.com/dhilipkumar5565-tech" target="_blank" class="btn-glow" style="width:100%; justify-content:space-between;">
+                        <span><i class="fab fa-github" style="margin-right:8px;"></i> GitHub</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="https://www.instagram.com/_.dhilip_.08?igsh=NTQ0cnRtcDY3OGd2" target="_blank" class="btn-glow" style="width:100%; justify-content:space-between;">
+                        <span><i class="fab fa-instagram" style="margin-right:8px;"></i> Instagram</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Area -->
+    <footer id="footer">
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/dhilip-kumar-3ba630335?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon" target="_blank" data-tooltip="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/dhilipkumar5565-tech" class="social-icon" target="_blank" data-tooltip="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/_.dhilip_.08?igsh=NTQ0cnRtcDY3OGd2" class="social-icon" target="_blank" data-tooltip="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p class="copyright">&copy; <span id="year"></span> | Designed with precision. System Online.</p>
+    </footer>
+    
+    <!-- Resume Modal Overlay -->
+    <div id="resume-modal" class="modal-overlay">
+        <div class="modal-container glass-panel">
+            <div class="modal-header" style="justify-content: flex-end;">
+                <button id="close-modal" class="close-btn"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <iframe src="Dhilipkumar Resume.pdf" class="resume-iframe"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to top button -->
+    <div id="back-to-top" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
